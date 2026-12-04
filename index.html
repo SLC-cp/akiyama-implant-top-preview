@@ -63,7 +63,7 @@ function show(k){
   frame=document.createElement('iframe');frame.title='デザインカンプ';frame.setAttribute('scrolling','no');
   stage.appendChild(frame);fit();
   frame.addEventListener('load',()=>{measure();timer=setInterval(measure,1000)});
-  frame.src='comp.html?v=3';
+  frame.src='comp.html?v=4';
 }
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{location.hash=b.dataset.v;scrollTo(0,0)}));
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
